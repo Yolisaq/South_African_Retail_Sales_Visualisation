@@ -1,0 +1,37 @@
+Date,Province,Category,Product,Quantity,Unit_Price_ZAR,Revenue_ZAR,Sales_Channel
+2025-01-05,Gauteng,Electronics,Laptop,2,12500,25000,Online
+2025-01-12,Western Cape,Furniture,Office Chair,5,1800,9000,In-store
+2025-01-18,KwaZulu-Natal,Electronics,Monitor,4,3200,12800,Online
+2025-02-03,Gauteng,Office Supplies,Printer Paper,30,85,2550,In-store
+2025-02-11,Eastern Cape,Electronics,Keyboard,8,450,3600,Online
+2025-02-22,Western Cape,Furniture,Desk,3,4200,12600,Online
+2025-03-04,Gauteng,Electronics,Laptop,3,12500,37500,In-store
+2025-03-16,Limpopo,Office Supplies,Printer Paper,40,85,3400,Online
+2025-03-27,Mpumalanga,Furniture,Office Chair,4,1800,7200,In-store
+2025-04-02,KwaZulu-Natal,Electronics,Monitor,6,3200,19200,Online
+2025-04-14,Gauteng,Office Supplies,Ink Cartridge,12,650,7800,Online
+2025-04-25,Free State,Furniture,Desk,2,4200,8400,In-store
+2025-05-06,Western Cape,Electronics,Laptop,1,12500,12500,Online
+2025-05-19,Gauteng,Furniture,Office Chair,7,1800,12600,In-store
+2025-05-28,North West,Office Supplies,Ink Cartridge,10,650,6500,Online
+2025-06-07,Eastern Cape,Electronics,Monitor,3,3200,9600,In-store
+2025-06-18,Gauteng,Electronics,Keyboard,15,450,6750,Online
+2025-06-29,KwaZulu-Natal,Furniture,Desk,4,4200,16800,Online
+2025-07-03,Limpopo,Office Supplies,Printer Paper,50,85,4250,In-store
+2025-07-15,Gauteng,Electronics,Laptop,2,12500,25000,Online
+2025-07-26,Western Cape,Furniture,Office Chair,6,1800,10800,In-store
+2025-08-08,Mpumalanga,Electronics,Monitor,5,3200,16000,Online
+2025-08-17,Gauteng,Office Supplies,Ink Cartridge,14,650,9100,In-store
+2025-08-28,Free State,Furniture,Desk,3,4200,12600,Online
+2025-09-05,KwaZulu-Natal,Electronics,Laptop,2,12500,25000,In-store
+2025-09-14,Gauteng,Furniture,Office Chair,8,1800,14400,Online
+2025-09-23,Eastern Cape,Office Supplies,Printer Paper,35,85,2975,In-store
+2025-10-04,Western Cape,Electronics,Keyboard,20,450,9000,Online
+2025-10-16,Gauteng,Electronics,Monitor,7,3200,22400,Online
+2025-10-27,North West,Furniture,Desk,2,4200,8400,In-store
+2025-11-06,Limpopo,Electronics,Laptop,1,12500,12500,Online
+2025-11-18,Gauteng,Office Supplies,Ink Cartridge,16,650,10400,In-store
+2025-11-29,KwaZulu-Natal,Furniture,Office Chair,5,1800,9000,Online
+2025-12-05,Gauteng,Electronics,Monitor,8,3200,25600,In-store
+2025-12-14,Western Cape,Office Supplies,Printer Paper,45,85,3825,Online
+2025-12-22,Eastern Cape,Furniture,Desk,2,4200,8400,In-store
